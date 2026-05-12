@@ -1,0 +1,5 @@
+上游快照来源：本工作区内的 opencode 仓库
+Commit：bbfa60c787f2ec459f1689b9a650ddbec9693ed9（bbfa60c78）
+提交说明：reimplement agent,provider and add file history
+快照日期（提交作者时间）：2025-04-21
+说明：该快照的 go.mod 仍使用历史 module path（termai）；二开 Phase 0 应整体替换为你的 module path 并修正 import。
